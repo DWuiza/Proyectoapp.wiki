@@ -1,9 +1,9 @@
 Proyecto de Eventos
 
-|Nombres|Rol|
+|Nombres|Correo|Rol|
 |-|-|
-|Ing Daniel Felipe Guiza|Desarrollador|
-|
+|Ing Daniel Felipe Guiza||Desarrollador|
+|Ing ||Desarrollador|
 |Ms.vinni|Asesor|
 
 
