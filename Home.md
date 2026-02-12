@@ -2,6 +2,6 @@
 |-|-|-|
 |Ing Daniel Felipe Guiza|danielf-guizag@unilibre.edu.co|Desarrollador|
 |Ing ||Desarrollador|
-|Ms.vinni||Asesor|
+|Ms.vinni|giovanni.briceno@unilibre.edu.co|Asesor|
 
 
