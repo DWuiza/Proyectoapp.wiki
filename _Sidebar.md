@@ -4,6 +4,6 @@
 * [Requerimientos](Requerimientos)
 * [Historias de Usuario](HistoriasUsuario)
 #### Diagrama UML
-* [Diagrama de Clase](Diagrama de Clases)
+* [Diagrama de clases](Diagrama de clases)
 #### Diseño
 * [Prototipo](Prototipo)
