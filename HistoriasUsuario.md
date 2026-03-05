@@ -1,11 +1,11 @@
 # Historias de Usuario
 | Codigo | Nombre | PU | Prioridad | Responsable | 
 |--------|--------|----|-----------|-------------|
-| HU001 |Crear evento | | | |
-| HU002 |Comprar boletas (reserva) | | | |
-| HU003 |Reportar pago | | | |
-| HU004 |Ver mis compras | | | |
-| HU005 |Ver eventos disponibles | | | |
+| [HU001](https://github.com/DWuiza/Proyectoapp/wiki/HU001) |Crear evento | | | |
+| [HU002](https://github.com/DWuiza/Proyectoapp/wiki/HU002) |Comprar boletas (reserva) | | | |
+| [HU003](https://github.com/DWuiza/Proyectoapp/wiki/HU003) |Reportar pago | | | |
+| [HU004](https://github.com/DWuiza/Proyectoapp/wiki/HU004) |Ver mis compras | | | |
+| [HU005](https://github.com/DWuiza/Proyectoapp/wiki/HU005) |Ver eventos disponibles | | | |
 
 
 
