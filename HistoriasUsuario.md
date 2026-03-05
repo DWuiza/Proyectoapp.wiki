@@ -1,6 +1,6 @@
 # Historias de Usuario
 
-## HU-01 Crear evento
+## HISTORIA DE USUARIO - 01 Crear evento
 **Como** usuario  
 **Quiero** crear un evento con hora, nombre evento, fecha, lugar y patrocinador del evento, número de boletas y número de boletas por cada una de las 3 ubicaciones  
 **Para que** pueda ofrecer boletas a la venta  
@@ -11,7 +11,7 @@
 - Zona C: 50 mil COP
 - Campos requeridos: nombre del evento, fecha, hora, lugar, patrocinador, número total de boletas, cantidades por zona
 
-## HU-02 Comprar boletas (reserva)
+## HISTORIA DE USUARIO - 02 Comprar boletas (reserva)
 **Como** usuario  
 **Quiero** comprar boletas para un evento  
 **Para que** pueda reservarlas y pagar después  
@@ -24,7 +24,7 @@
 - Las boletas deben mantenerse reservadas para el usuario hasta 24 horas; si pasa ese tiempo deben quedar libres
 - Para el tiempo de reserva se usará un archivo de propiedades
 
-## HU-03 Reportar pago
+## HISTORIA DE USUARIO - 03 Reportar pago
 **Como** usuario  
 **Quiero** reportar el pago de las boletas reservadas  
 **Para que** se registren como pagadas  
@@ -36,7 +36,7 @@
 - Las boletas se registran al comprador
 - Se permitirá estrictamente un solo registro con el valor exacto
 
-## HU-04 Ver mis compras
+## HISTORIA DE USUARIO - 04 Ver mis compras
 **Como** usuario  
 **Quiero** ver listado de las compras de las boletas de los eventos que yo he realizado y ver su estado  
 **Para que** sepa qué tengo reservado o pagado  
@@ -45,7 +45,7 @@
 - Mostrar: Nombre del evento, número de boletas compradas, ubicaciones (Ejemplo: K11), valor que se debe pagar, estado (reservada, pagada o cancelado por no pago), fecha del evento
 - Ordenadas por fecha la más reciente primero
 
-## HU-05 Ver eventos disponibles
+## HISTORIA DE USUARIO - 05 Ver eventos disponibles
 **Como** usuario  
 **Quiero** ver la lista de los eventos disponibles, con la fecha del evento, nombre del evento y boletas disponibles por zona (localidad)  
 **Para que** pueda decidir y reservar boletas  
