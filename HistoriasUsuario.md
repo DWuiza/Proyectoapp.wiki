@@ -3,7 +3,7 @@
 |--------|--------|----|-----------|-------------|
 | [HU001](https://github.com/DWuiza/Proyectoapp/wiki/HU001) |Crear evento | Alta | Alta | |
 | [HU002](https://github.com/DWuiza/Proyectoapp/wiki/HU002) |Comprar boletas (reserva) | Media | Alta | |
-| [HU003](https://github.com/DWuiza/Proyectoapp/wiki/HU003) |Reportar pago | | | |
+| [HU003](https://github.com/DWuiza/Proyectoapp/wiki/HU003) |Reportar pago | Media | Alta | |
 | [HU004](https://github.com/DWuiza/Proyectoapp/wiki/HU004) |Ver mis compras | Baja | Media | |
 | [HU005](https://github.com/DWuiza/Proyectoapp/wiki/HU005) |Ver eventos disponibles | Baja | Alta | |
 
