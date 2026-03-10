@@ -1,9 +1,9 @@
-#### Descripción
+##### Descripción
 * [Descripción](Descripción)
-#### Analisis
+##### Analisis
 * [Requerimientos](Requerimientos)
 * [Historias de Usuario](HistoriasUsuario)
-#### Diagrama UML
+##### Diagrama UML
 * [Diagrama de Clases](Diagrama de Clases)
-#### Diseño
+##### Diseño
 * [Prototipo](Prototipo)
